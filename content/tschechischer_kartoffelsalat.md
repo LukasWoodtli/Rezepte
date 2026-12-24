@@ -24,7 +24,7 @@ Kartoffeln, Sellerie und Karotten kochen.
 
 Kartoffeln warm schälen. In ca. 1 cm grosse Würfel schneiden.
 
-Sellerie und Karotten feiner schneiden.
+Saure Gurken, Sellerie und Karotten feiner schneiden.
 
 Zwiebel fein hacken.
 
